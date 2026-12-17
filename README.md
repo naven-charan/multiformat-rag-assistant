@@ -6,6 +6,19 @@ It ingests **PDF** (selectable text, native tables, and scanned-page OCR fallbac
 
 ---
 
+## Screenshots
+
+### Chat Assistant (Grounded Answers & Source Citations)
+![Chat Assistant UI showing grounded answer and expanded citation snippets](docs/screenshots/chat_assistant.png)
+
+### Knowledge Base & Document Management
+![Knowledge Base UI showing file upload, progress status, duplicate policy, and document inventory](docs/screenshots/knowledge_base.png)
+
+### FastAPI Interactive API Docs (`/docs`)
+![FastAPI Swagger UI showing document, chat, and health endpoints](docs/screenshots/api_docs.png)
+
+---
+
 ## Project Structure
 
 ```text
@@ -29,6 +42,8 @@ rag-intern-project/
 │       └── rag_chat.py          # Vector search, metadata filters, grounded prompt, citations
 ├── ui/
 │   └── app.py                   # Streamlit UI (Chat Assistant separate from Knowledge Base)
+├── docs/
+│   └── screenshots/             # Project build UI & API screenshots
 ├── sample_data/
 │   ├── generate_samples.py      # Script to regenerate synthetic test files
 │   ├── equipment_specs.csv
@@ -48,6 +63,8 @@ rag-intern-project/
 │   ├── test_ingestion.py
 │   ├── test_document_delete.py
 │   └── test_rag_answers.py
+├── .github/workflows/
+│   └── ci.yml                   # GitHub Actions CI running pytest + Tesseract
 ├── .env.example
 ├── requirements.txt
 └── README.md

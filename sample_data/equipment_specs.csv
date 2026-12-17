@@ -1,0 +1,4 @@
+Asset,Model,Max_Temperature_C,Operating_Voltage_V,Inspection_Interval_Days,Service_Contact
+Detector,DTR-500,65,24,180,service@example.test
+Cooling_Fan,CF-12,50,12,90,maintenance@example.test
+Xray_Generator,XG-220,70,230,365,service@example.test

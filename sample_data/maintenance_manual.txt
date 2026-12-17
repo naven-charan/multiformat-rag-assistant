@@ -1,0 +1,20 @@
+NORTHSTAR IMAGING — DEMO EQUIPMENT MANUAL
+Document ID: NS-MAN-001 | Revision: 1.2
+
+1. Detector DTR-500
+The DTR-500 detector must operate below 65 degrees Celsius. Its nominal supply is 24 V.
+Inspect the detector cooling path every 180 days. If temperature exceeds the limit, stop scanning,
+allow the unit to cool, and inspect the fan and air inlet before restarting.
+
+2. Alarm reference table
+Code | Alarm | Likely cause | Recommended action
+E104 | Detector temperature high | Air inlet blocked or fan failure | Stop scan; check fan and clear inlet
+E205 | Low detector voltage | Supply interruption or loose connector | Check 24 V supply and connector seating
+E310 | Image transfer timeout | Network congestion or disconnected cable | Check network link and retry transfer
+
+3. Safety
+Only trained staff may open the equipment enclosure. Disconnect power before servicing internal components.
+Do not bypass temperature or voltage alarms.
+
+4. Support
+For this fictional demo dataset, contact service@example.test. Do not use this address for real support.
